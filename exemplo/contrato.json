@@ -1,0 +1,36 @@
+{
+  "language": "en",
+  "client": "Padaria Trigo Real (fictional)",
+  "freelancer": "Ana Souza (fictional)",
+  "scope": "Design and build a one-page website with online menu and contact form.",
+  "deliverables": [
+    "Homepage design",
+    "Responsive HTML/CSS page",
+    "Contact form wired to client email",
+    "One training call"
+  ],
+  "fee": 4800,
+  "currency": "BRL",
+  "milestones": [
+    {
+      "label": "Signing",
+      "pct": 40
+    },
+    {
+      "label": "Design approval",
+      "pct": 30
+    },
+    {
+      "label": "Launch",
+      "pct": 30
+    }
+  ],
+  "payment_terms_days": 7,
+  "revisions_included": 2,
+  "ip_transfer": "on_full_payment",
+  "confidentiality_months": 12,
+  "termination_notice_days": 15,
+  "start_date": "2027-01-10",
+  "end_date": "2027-02-20",
+  "governing_law": ""
+}
